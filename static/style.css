@@ -1,0 +1,12 @@
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c30;--line:#293550;--text:#edf2ff;--muted:#a4b0c7;--accent:#8be0b0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#182644 0,#0b1020 55%);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:850px;margin:42px auto;padding:0 18px}header{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:26px}
+.eyebrow{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:700}h1{font-size:34px;margin:4px 0}h2{font-size:19px;margin:0}.muted,header p,footer{color:var(--muted)}header p{margin:2px 0}
+.status,.tag{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:var(--muted);font-size:12px;white-space:nowrap}.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:6px}
+.card{background:rgba(20,28,48,.94);border:1px solid var(--line);border-radius:17px;padding:23px;margin:16px 0;box-shadow:0 12px 35px #0002}
+.section-title,.release-line{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{font-size:13px}
+.downloads{display:grid;gap:9px;margin-top:14px}.download{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px}.download a,.release-line a{color:var(--accent);text-decoration:none}.download a:hover,.release-line a:hover{text-decoration:underline}
+form{display:grid;gap:14px;margin-top:17px}label{display:grid;gap:6px;color:var(--muted);font-size:13px}input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;background:#0d1527;color:var(--text);font:inherit}
+button{background:var(--accent);border:0;border-radius:9px;padding:12px 18px;color:#0c1a16;font-weight:750;cursor:pointer}button:hover{filter:brightness(1.07)}.message{color:var(--accent);font-size:13px}.error{color:#ff9a9a;margin-top:8px;font-size:13px}
+pre{overflow:auto;background:#0a1120;border:1px solid var(--line);border-radius:10px;padding:14px;color:#c8f2d8}footer{text-align:center;font-size:12px;padding:15px}
+.small{font-size:12px}@media(max-width:600px){header{align-items:flex-start;flex-direction:column}.card{padding:17px}.section-title{align-items:flex-start;flex-direction:column}.download{align-items:flex-start;flex-direction:column}}

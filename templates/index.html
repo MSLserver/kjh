@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XMR Manager</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div><div class="eyebrow">DOCKER CONTROL PANEL</div><h1>XMR Manager</h1>
+    <p>官方 XMRig 下载与挖矿参数管理</p></div>
+    <span class="status"><i></i> 管理服务在线</span>
+  </header>
+
+  <section class="card">
+    <div class="section-title"><h2>下载 XMRig</h2><span class="tag">官方 GitHub Releases</span></div>
+    <p class="muted">选择与你的操作系统和 CPU 架构匹配的压缩包。下载后请核对官方发布页提供的校验信息，再手动解压运行。</p>
+    <div class="release-line"><strong id="version">正在读取版本…</strong><a id="releasePage" target="_blank" rel="noopener noreferrer">官方发布页面 ↗</a></div>
+    <div id="downloads" class="downloads">正在加载可用下载文件…</div>
+    <div id="releaseError" class="error" role="alert"></div>
+  </section>
+
+  <section class="card">
+    <div class="section-title"><h2>挖矿参数</h2><span class="tag">本地保存</span></div>
+    <form id="configForm">
+      <label>XMR 钱包地址<input id="wallet" autocomplete="off" placeholder="输入你自己的 XMR 钱包地址"></label>
+      <label>矿池地址<input id="pool" required autocomplete="off"></label>
+      <label>矿工名称<input id="worker" autocomplete="off"></label>
+      <label>CPU 线程数<input id="threads" type="number" min="1" max="256" required></label>
+      <button type="submit">保存配置</button>
+      <span id="saveMessage" class="message" role="status"></span>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>本机手动启动示例</h2>
+    <p class="muted">下载并解压官方 XMRig 后，在你拥有或获准管理的设备上打开终端执行。将占位符替换为已保存的参数。</p>
+    <pre><code>./xmrig -o YOUR_POOL:PORT -u YOUR_XMR_WALLET -p worker01 --threads=4</code></pre>
+    <p class="muted small">Windows 可在解压目录的 PowerShell 中运行 xmrig.exe，并使用相同参数。首次运行前请确认下载来源、文件签名/哈希和设备授权。</p>
+  </section>
+
+  <footer>此面板仅提供下载链接和配置保存，不会远程安装或启动矿工。</footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
